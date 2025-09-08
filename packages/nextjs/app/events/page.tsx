@@ -6,6 +6,12 @@ import { Address } from "~~/components/scaffold-eth";
 import { useScaffoldEventHistory } from "~~/hooks/scaffold-eth";
 
 const Events: NextPage = () => {
+  //implement an event and emit for the approve() function to make it clear when it has been executed
+  // const { data: approveEvents, isLoading: isApproveEventsLoading } = useScaffoldEventHistory({
+  //   contractName: "DEX",
+  //   eventName: "Approve",
+  // });
+
   const { data: EthToTokenEvents, isLoading: isEthToTokenEventsLoading } = useScaffoldEventHistory({
     contractName: "DEX",
     eventName: "EthToTokenSwap",
